@@ -1,0 +1,9 @@
+name: Forge live
+on: push
+permissions: {}
+jobs:
+  check:
+    name: forge-live
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"
